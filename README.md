@@ -30,7 +30,7 @@ I'm an engineering student interested in exploring electronics, semiconductor te
 - EDA Playground
 
 ### Let's Connect
-- LinkedIn: [Your LinkedIn Profile]
+- LinkedIn: www.linkedin.com/in/aadarsh-chaurasia-023654412
 
 ---
 
