@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Aadarsh! 
 
-<!--
-**aadarsh-vlsi/aadarsh-vlsi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### First-Year B.Tech Student | ECE (VLSI)
 
-Here are some ideas to get you started:
+I'm an engineering student interested in exploring electronics, semiconductor technology and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Learning
+- Digital Electronics
+- Verilog HDL
+- C Programming
+- Python Programming
+
+### Technical Interests
+- VLSI Design
+- RTL Design
+- Semiconductor Technology
+- Embedded Systems
+
+### My Goals
+- Build practical Verilog projects.
+- Strengthen my digital electronics fundamentals.
+- Develop problem-solving and programming skills.
+- Explore real-world engineering projects.
+
+### Languages & Tools
+- C
+- Python
+- Verilog HDL
+- Git & GitHub
+- EDA Playground
+
+### Let's Connect
+- LinkedIn: [Your LinkedIn Profile]
+
+---
+
+*Learning, building and improving every day!*
